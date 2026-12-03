@@ -3559,3 +3559,33 @@ section:has(+ section.storm-check-wrap) .callout strong { color: #fff; }
 @media (max-width:371px){ .topbar{font-size:.68rem} }
 
 @media (max-width:760px){.hero-with-bg::before{background-image:url("/images/from-live/dji_fly_20250505-800w.webp")}}
+
+/* How To page (/how-to/) — one .howto-item article per video; add more articles inside .howto-list */
+.howto-list { display: grid; gap: 3rem; }
+.howto-item { display: grid; gap: 1.25rem; }
+.howto-item + .howto-item { padding-top: 3rem; border-top: 1px solid var(--gray-border); }
+.howto-video { margin: 0 auto; max-width: 1000px; width: 100%; }
+.howto-video video { width: 100%; height: auto; border-radius: 12px; display: block; background: #000; box-shadow: var(--shadow); }
+.howto-video figcaption { font-size: .9rem; margin-top: .6rem; text-align: center; color: var(--gray); }
+.howto-steps { list-style: none; counter-reset: howto; padding: 0; margin: 0 auto; max-width: 52rem; display: grid; gap: .7rem; }
+.howto-steps li {
+  counter-increment: howto; position: relative;
+  padding: .85rem 1rem .85rem 3.4rem;
+  background: var(--panel); border: 1px solid var(--gray-border);
+  border-radius: var(--radius); color: var(--gray);
+}
+.howto-steps li::before {
+  content: counter(howto);
+  position: absolute; left: .9rem; top: .8rem;
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 1.8rem; height: 1.8rem; border-radius: 50%;
+  background: var(--red); color: var(--white); font-weight: 800; font-size: .85rem;
+}
+.howto-steps li strong { color: var(--charcoal); }
+
+
+/* Desktop nav: slightly tighter link padding so the new How To tab fits on one row with Contact */
+@media (min-width: 1181px) {
+  .site-header .nav-links a,
+  .site-header .nav-links button.nav-drop { padding-left: .3rem; padding-right: .3rem; }
+}
