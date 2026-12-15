@@ -127,21 +127,6 @@
       "permanent": true
     },
     {
-      "source": "/service-area/huntersville-nc",
-      "destination": "/areas-we-serve",
-      "permanent": true
-    },
-    {
-      "source": "/service-area/mooresville-nc",
-      "destination": "/areas-we-serve",
-      "permanent": true
-    },
-    {
-      "source": "/service-area/davidson-nc",
-      "destination": "/areas-we-serve",
-      "permanent": true
-    },
-    {
       "source": "/service-area/concord-nc",
       "destination": "/areas-we-serve",
       "permanent": true
